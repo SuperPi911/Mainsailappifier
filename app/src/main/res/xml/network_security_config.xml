@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- This base-config allows cleartext HTTP traffic for all domains by default.
+         Use this when your app needs to connect to dynamic or unknown HTTP endpoints,
+         such as local network devices with varying IP addresses. -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

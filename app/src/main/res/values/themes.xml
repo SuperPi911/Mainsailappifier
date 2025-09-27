@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MainsailAppifier" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="android:windowBackground">@color/black</item>
+    </style>
+
+    <style name="Theme.App.SplashScreen" parent="Theme.MainsailAppifier">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+</resources>
